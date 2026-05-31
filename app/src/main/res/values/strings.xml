@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LabThreadsAsyncTask</string>
+    <string name="title_lab">Lab Threads &amp; AsyncTask</string>
+    <string name="status_ready">Statut : prêt</string>
+    <string name="btn_load_thread">Charger image </string>
+    <string name="btn_heavy_async">Calcul lourd </string>
+    <string name="btn_toast">Afficher Toast</string>
+    <string name="desc_image">Image chargée</string>
+</resources>
